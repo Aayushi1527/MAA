@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Maa❤️</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Georgia', serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffe6e6, #fff5f5, #ffeaea);
+      overflow-x: hidden;
+      padding: 30px;
+    }
+
+    .letter-box {
+      background: white;
+      width: 90%;
+      max-width: 700px;
+      padding: 40px;
+      border-radius: 25px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+      text-align: center;
+      position: relative;
+      animation: fadeIn 2s ease;
+      margin-bottom: 50px;
+    }
+
+    h1 {
+      color: #d45d79;
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .message {
+      color: #444;
+      font-size: 1.25rem;
+      line-height: 2;
+      margin-bottom: 30px;
+    }
+
+    .signature {
+      font-size: 1.4rem;
+      color: #c94f7c;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+
+    .heart {
+      font-size: 2rem;
+      animation: pulse 1.5s infinite;
+      display: inline-block;
+      margin-top: 10px;
+    }
+
+    .floating-hearts span {
+      position: absolute;
+      color: pink;
+      font-size: 20px;
+      animation: floatUp 6s linear infinite;
+      opacity: 0.7;
+    }
+
+    .floating-hearts span:nth-child(1) { left: 10%; animation-delay: 0s; }
+    .floating-hearts span:nth-child(2) { left: 30%; animation-delay: 2s; }
+    .floating-hearts span:nth-child(3) { left: 70%; animation-delay: 4s; }
+    .floating-hearts span:nth-child(4) { left: 90%; animation-delay: 1s; }
+
+    button {
+      margin-top: 25px;
+      padding: 14px 28px;
+      border: none;
+      border-radius: 30px;
+      background: #d45d79;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #b93f63;
+      transform: scale(1.05);
+    }
+
+    /* Flip Book Section */
+    .memory-title {
+      font-size: 2rem;
+      color: #c94f7c;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .flip-book {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .flip-card {
+      background-color: transparent;
+      width: 260px;
+      height: 340px;
+      perspective: 1000px;
+    }
+
+    .flip-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      transition: transform 0.8s;
+      transform-style: preserve-3d;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      border-radius: 20px;
+    }
+
+    .flip-card:hover .flip-card-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flip-card-front,
+    .flip-card-back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .flip-card-front {
+      background: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 15px;
+    }
+
+    .flip-card-front img {
+      width: 100%;
+      height: 75%;
+      object-fit: cover;
+      border-radius: 15px;
+      margin-bottom: 12px;
+    }
+
+    .flip-card-front h3 {
+      color: #d45d79;
+      font-size: 1.2rem;
+    }
+
+    .flip-card-back {
+      background: #fff0f5;
+      color: #555;
+      transform: rotateY(180deg);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 25px;
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.9);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+    @keyframes floatUp {
+      0% {
+        bottom: -20px;
+        opacity: 0;
+      }
+      20% {
+        opacity: 0.8;
+      }
+      100% {
+        bottom: 100%;
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="floating-hearts">
+    <span>❤️</span>
+    <span>💖</span>
+    <span>💕</span>
+    <span>💗</span>
+  </div>
+
+  <div class="letter-box">
+    <h1>Dear Maa❤️</h1>
+
+    <p class="message">
+      तू कितनी अच्ची है, तू कितनी भोली है, प्यारी प्यारी है❤️
+
+     ओ माँ, ओ माँ, ओ माँ, ओ  माँ...
+
+    यह जो दुनिया है, वन है कांटो का, तू फुलवारी है🌸
+    
+    ओ माँ, ओ माँ, ओ माँ, ओ माँ🎀
+    </p>
+
+    <div class="signature">
+      Forever your child,<br>
+      Aayushi 💕
+    </div>
+
+    <div class="heart">❤️</div>
+
+    <button onclick="showLove()">Click for a Hug 🤗</button>
+  </div>
+
+  <h2 class="memory-title">Our Beautiful Memories 📸</h2>
+
+  <div class="flip-book">
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="MAAChhath.jpeg" alt="Memory 1">
+          <h3>Happy Moment</h3>
+        </div>
+        <div class="flip-card-back">
+          Smiling❤️
+        </div>
+      </div>
+    </div>
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="MaaDadiPapa.jpeg" alt="Memory 2">
+          <h3>Family</h3>
+        </div>
+        <div class="flip-card-back">
+           Teachers/Guardians🌸
+        </div>
+      </div>
+    </div>
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="US.jpeg" alt="Memory 3">
+          <h3>Smiling together</h3>
+        </div>
+        <div class="flip-card-back">
+           US🌸
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="WE.jpeg" alt="Memory 4">
+          <h3>Always Together</h3>
+        </div>
+        <div class="flip-card-back">
+         Maa beti🌸
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="Phool&Phool.jpeg" alt="Mem">
+          <h3>Sundar mummy</h3>
+        </div>
+        <div class="flip-card-back">
+          Phool&Phool💕        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function showLove() {
+      alert("Sending the biggest hug and all my love to Mumma 🤗❤️");
+    }
+  </script>
+
+</body>
+</html>
